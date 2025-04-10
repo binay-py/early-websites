@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Buses - BusGo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">BusGo</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">My Bookings</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline">Login</button>
+                <button class="btn btn-primary">Sign Up</button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo-text">BusGo</span>
+            <button class="close-menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">My Bookings</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <div class="mobile-auth-buttons">
+            <button class="btn btn-outline">Login</button>
+            <button class="btn btn-primary">Sign Up</button>
+        </div>
+    </div>
+
+    <!-- Search Results -->
+    <section class="search-results">
+        <div class="container">
+            <div class="search-summary">
+                <h1>Buses from <span id="from-city">New York</span> to <span id="to-city">Boston</span></h1>
+                <p>Journey Date: <span id="journey-date">2023-10-15</span> | <span id="passenger-count">2</span> Passengers</p>
+                <div class="search-actions">
+                    <button class="btn btn-outline btn-sm" id="modify-search">
+                        <i class="fas fa-edit"></i> Modify Search
+                    </button>
+                </div>
+            </div>
+
+            <!-- Filter Options -->
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label>Departure Time</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="departure-time" value="morning">
+                            <span>Morning (6AM - 12PM)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="departure-time" value="afternoon">
+                            <span>Afternoon (12PM - 6PM)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="departure-time" value="evening">
+                            <span>Evening (6PM - 12AM)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="departure-time" value="night">
+                            <span>Night (12AM - 6AM)</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Bus Type</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bus-type" value="ac">
+                            <span>AC</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bus-type" value="non-ac">
+                            <span>Non-AC</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bus-type" value="sleeper">
+                            <span>Sleeper</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="bus-type" value="seater">
+                            <span>Seater</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Price Range</label>
+                    <div class="range-slider">
+                        <input type="range" min="10" max="100" value="50" class="slider" id="price-range">
+                        <div class="range-values">
+                            <span>$10</span>
+                            <span id="price-value">$50</span>
+                            <span>$100</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bus List -->
+            <div class="bus-list">
+                <!-- Bus Item 1 -->
+                <div class="bus-item">
+                    <div class="bus-details">
+                        <div class="bus-name">
+                            <h3>Express Liner</h3>
+                            <div class="bus-type">AC Sleeper</div>
+                        </div>
+                        <div class="bus-timing">
+                            <div class="departure">
+                                <div class="time">08:00 AM</div>
+                                <div class="city">New York</div>
+                            </div>
+                            <div class="duration">
+                                <div class="time">4h 30m</div>
+                                <div class="line"></div>
+                            </div>
+                            <div class="arrival">
+                                <div class="time">12:30 PM</div>
+                                <div class="city">Boston</div>
+                            </div>
+                        </div>
+                        <div class="bus-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-plug"></i> Power Outlet</span>
+                            <span class="amenity"><i class="fas fa-tv"></i> Entertainment</span>
+                            <span class="amenity"><i class="fas fa-toilet"></i> Toilet</span>
+                        </div>
+                        <div class="bus-price">
+                            <div class="price">$35</div>
+                            <div class="seats-left">32 seats left</div>
+                        </div>
+                    </div>
+                    <div class="bus-actions">
+                        <button class="btn btn-primary" onclick="location.href='booking.html'">Select Seats</button>
+                        <button class="btn btn-outline btn-sm view-details">View Details</button>
+                    </div>
+                    <div class="bus-expanded-details hidden">
+                        <div class="bus-reviews">
+                            <h4>Reviews</h4>
+                            <div class="rating">
+                                <span class="rating-value">4.5</span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="review-count">(120 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="bus-policies">
+                            <h4>Policies</h4>
+                            <div class="policy">
+                                <i class="fas fa-exchange-alt"></i>
+                                <div class="policy-details">
+                                    <h5>Cancellation Policy</h5>
+                                    <p>Free cancellation up to 24 hours before departure. 50% refund after that.</p>
+                                </div>
+                            </div>
+                            <div class="policy">
+                                <i class="fas fa-suitcase"></i>
+                                <div class="policy-details">
+                                    <h5>Baggage Allowance</h5>
+                                    <p>2 bags per passenger (max 20kg each)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bus Item 2 -->
+                <div class="bus-item">
+                    <div class="bus-details">
+                        <div class="bus-name">
+                            <h3>City Cruiser</h3>
+                            <div class="bus-type">AC Seater</div>
+                        </div>
+                        <div class="bus-timing">
+                            <div class="departure">
+                                <div class="time">10:30 AM</div>
+                                <div class="city">New York</div>
+                            </div>
+                            <div class="duration">
+                                <div class="time">4h 15m</div>
+                                <div class="line"></div>
+                            </div>
+                            <div class="arrival">
+                                <div class="time">02:45 PM</div>
+                                <div class="city">Boston</div>
+                            </div>
+                        </div>
+                        <div class="bus-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-plug"></i> Power Outlet</span>
+                            <span class="amenity"><i class="fas fa-snowflake"></i> AC</span>
+                        </div>
+                        <div class="bus-price">
+                            <div class="price">$28</div>
+                            <div class="seats-left">15 seats left</div>
+                        </div>
+                    </div>
+                    <div class="bus-actions">
+                        <button class="btn btn-primary" onclick="location.href='booking.html'">Select Seats</button>
+                        <button class="btn btn-outline btn-sm view-details">View Details</button>
+                    </div>
+                    <div class="bus-expanded-details hidden">
+                        <div class="bus-reviews">
+                            <h4>Reviews</h4>
+                            <div class="rating">
+                                <span class="rating-value">4.2</span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="review-count">(85 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="bus-policies">
+                            <h4>Policies</h4>
+                            <div class="policy">
+                                <i class="fas fa-exchange-alt"></i>
+                                <div class="policy-details">
+                                    <h5>Cancellation Policy</h5>
+                                    <p>Free cancellation up to 12 hours before departure. No refund after that.</p>
+                                </div>
+                            </div>
+                            <div class="policy">
+                                <i class="fas fa-suitcase"></i>
+                                <div class="policy-details">
+                                    <h5>Baggage Allowance</h5>
+                                    <p>1 bag per passenger (max 15kg each)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bus Item 3 -->
+                <div class="bus-item">
+                    <div class="bus-details">
+                        <div class="bus-name">
+                            <h3>Night Rider</h3>
+                            <div class="bus-type">AC Sleeper</div>
+                        </div>
+                        <div class="bus-timing">
+                            <div class="departure">
+                                <div class="time">11:00 PM</div>
+                                <div class="city">New York</div>
+                            </div>
+                            <div class="duration">
+                                <div class="time">4h 45m</div>
+                                <div class="line"></div>
+                            </div>
+                            <div class="arrival">
+                                <div class="time">03:45 AM</div>
+                                <div class="city">Boston</div>
+                            </div>
+                        </div>
+                        <div class="bus-amenities">
+                            <span class="amenity"><i class="fas fa-wifi"></i> WiFi</span>
+                            <span class="amenity"><i class="fas fa-plug"></i> Power Outlet</span>
+                            <span class="amenity"><i class="fas fa-tv"></i> Entertainment</span>
+                            <span class="amenity"><i class="fas fa-toilet"></i> Toilet</span>
+                            <span class="amenity"><i class="fas fa-utensils"></i> Snacks</span>
+                        </div>
+                        <div class="bus-price">
+                            <div class="price">$42</div>
+                            <div class="seats-left">8 seats left</div>
+                        </div>
+                    </div>
+                    <div class="bus-actions">
+                        <button class="btn btn-primary" onclick="location.href='booking.html'">Select Seats</button>
+                        <button class="btn btn-outline btn-sm view-details">View Details</button>
+                    </div>
+                    <div class="bus-expanded-details hidden">
+                        <div class="bus-reviews">
+                            <h4>Reviews</h4>
+                            <div class="rating">
+                                <span class="rating-value">4.8</span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="review-count">(210 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="bus-policies">
+                            <h4>Policies</h4>
+                            <div class="policy">
+                                <i class="fas fa-exchange-alt"></i>
+                                <div class="policy-details">
+                                    <h5>Cancellation Policy</h5>
+                                    <p>Free cancellation up to 48 hours before departure. 75% refund after that.</p>
+                                </div>
+                            </div>
+                            <div class="policy">
+                                <i class="fas fa-suitcase"></i>
+                                <div class="policy-details">
+                                    <h5>Baggage Allowance</h5>
+                                    <p>2 bags per passenger (max 25kg each)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">BusGo</span>
+                    <p>Your trusted partner for bus ticket bookings.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +1 (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> support@busgo.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, New York, NY 10001</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 BusGo. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

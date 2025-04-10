@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusGo - Book Bus Tickets Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">BusGo</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="#">My Bookings</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline">Login</button>
+                <button class="btn btn-primary">Sign Up</button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo-text">BusGo</span>
+            <button class="close-menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="#">My Bookings</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <div class="mobile-auth-buttons">
+            <button class="btn btn-outline">Login</button>
+            <button class="btn btn-primary">Sign Up</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Book Your Bus Tickets Online</h1>
+                <p>Travel with comfort and convenience. Book your bus tickets in just a few clicks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Form -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-card">
+                <h2>Search for Buses</h2>
+                <form id="search-form" action="buses.html">
+                    <div class="form-group">
+                        <label for="from">From</label>
+                        <div class="input-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" id="from" name="from" placeholder="Departure City" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="to">To</label>
+                        <div class="input-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" id="to" name="to" placeholder="Arrival City" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date of Journey</label>
+                        <div class="input-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="passengers">Passengers</label>
+                        <div class="input-icon">
+                            <i class="fas fa-users"></i>
+                            <select id="passengers" name="passengers" required>
+                                <option value="1">1 Passenger</option>
+                                <option value="2">2 Passengers</option>
+                                <option value="3">3 Passengers</option>
+                                <option value="4">4 Passengers</option>
+                                <option value="5">5 Passengers</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Search Buses</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Routes -->
+    <section class="popular-routes">
+        <div class="container">
+            <h2 class="section-title">Popular Routes</h2>
+            <div class="routes-grid">
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="route-cities">
+                            <span class="from-city">New York</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="to-city">Boston</span>
+                        </div>
+                        <div class="route-details">
+                            <span class="route-price">From $25</span>
+                            <span class="route-duration">4h 30m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Book Now</button>
+                </div>
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="route-cities">
+                            <span class="from-city">Los Angeles</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="to-city">San Francisco</span>
+                        </div>
+                        <div class="route-details">
+                            <span class="route-price">From $40</span>
+                            <span class="route-duration">6h 15m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Book Now</button>
+                </div>
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="route-cities">
+                            <span class="from-city">Chicago</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="to-city">Detroit</span>
+                        </div>
+                        <div class="route-details">
+                            <span class="route-price">From $30</span>
+                            <span class="route-duration">4h 45m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Book Now</button>
+                </div>
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="route-cities">
+                            <span class="from-city">Miami</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="to-city">Orlando</span>
+                        </div>
+                        <div class="route-details">
+                            <span class="route-price">From $20</span>
+                            <span class="route-duration">3h 30m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Book Now</button>
+                </div>
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="route-cities">
+                            <span class="from-city">Seattle</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="to-city">Portland</span>
+                        </div>
+                        <div class="route-details">
+                            <span class="route-price">From $22</span>
+                            <span class="route-duration">3h 15m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Book Now</button>
+                </div>
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="route-cities">
+                            <span class="from-city">Dallas</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <span class="to-city">Houston</span>
+                        </div>
+                        <div class="route-details">
+                            <span class="route-price">From $18</span>
+                            <span class="route-duration">3h 45m</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-sm">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose BusGo</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <h3>Easy Booking</h3>
+                    <p>Book your bus tickets in just a few clicks with our user-friendly platform.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Wide Selection</h3>
+                    <p>Choose from a wide range of buses and routes across the country.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Best Prices</h3>
+                    <p>Get the best deals and discounts on bus tickets for your journey.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our customer support team is available round the clock to assist you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">BusGo</span>
+                    <p>Your trusted partner for bus ticket bookings.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +1 (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> support@busgo.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, New York, NY 10001</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 BusGo. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Add these meta tags -->
+    <meta name="description" content="BusGo - Your bus ticket booking confirmation. View and download your ticket details.">
+    <meta property="og:title" content="Booking Confirmation - BusGo">
+    <meta property="og:description" content="View and manage your confirmed bus ticket booking with BusGo">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <!-- Existing tags -->
+    <title>Booking Confirmation - BusGo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">BusGo</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">My Bookings</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline">Login</button>
+                <button class="btn btn-primary">Sign Up</button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo-text">BusGo</span>
+            <button class="close-menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">My Bookings</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <div class="mobile-auth-buttons">
+            <button class="btn btn-outline">Login</button>
+            <button class="btn btn-primary">Sign Up</button>
+        </div>
+    </div>
+
+    <!-- Confirmation Section -->
+    <section class="confirmation">
+        <div class="container">
+            <div class="confirmation-header">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h1>Booking Confirmed!</h1>
+                <p>Your booking has been confirmed. Your tickets have been sent to your email.</p>
+            </div>
+
+            <div class="booking-details">
+                <div class="booking-id">
+                    <h3>Booking ID: <span>BG78945612</span></h3>
+                    <p>Please save this booking ID for future reference</p>
+                </div>
+
+                <div class="ticket-details">
+                    <div class="ticket-header">
+                        <h3>Express Liner</h3>
+                        <div class="ticket-type">AC Sleeper</div>
+                    </div>
+                    <div class="ticket-journey">
+                        <div class="journey-point">
+                            <div class="city">New York</div>
+                            <div class="time">08:00 AM</div>
+                            <div class="date">15 Oct 2023</div>
+                        </div>
+                        <div class="journey-line">
+                            <div class="duration">4h 30m</div>
+                        </div>
+                        <div class="journey-point">
+                            <div class="city">Boston</div>
+                            <div class="time">12:30 PM</div>
+                            <div class="date">15 Oct 2023</div>
+                        </div>
+                    </div>
+                    <div class="passenger-list">
+                        <h4>Passenger Details</h4>
+                        <div class="passenger">
+                            <div class="passenger-name">John Doe</div>
+                            <div class="passenger-details">
+                                <span>Age: 32</span>
+                                <span>Seat: 5A</span>
+                            </div>
+                        </div>
+                        <div class="passenger">
+                            <div class="passenger-name">Jane Doe</div>
+                            <div class="passenger-details">
+                                <span>Age: 28</span>
+                                <span>Seat: 5B</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ticket-price">
+                        <h4>Price Details</h4>
+                        <div class="price-item">
+                            <span>Base Fare (2 Tickets)</span>
+                            <span>$70.00</span>
+                        </div>
+                        <div class="price-item">
+                            <span>Service Fee</span>
+                            <span>$5.00</span>
+                        </div>
+                        <div class="price-item">
+                            <span>GST (5%)</span>
+                            <span>$3.75</span>
+                        </div>
+                        <div class="price-total">
+                            <span>Total Amount</span>
+                            <span>$78.75</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="boarding-point">
+                    <h4>Boarding Point</h4>
+                    <div class="boarding-details">
+                        <p><strong>New York Central Bus Station</strong></p>
+                        <p>625 8th Avenue, New York, NY 10018</p>
+                        <p>Please arrive at least 30 minutes before departure</p>
+                    </div>
+                </div>
+
+                <div class="important-info">
+                    <h4>Important Information</h4>
+                    <ul>
+                        <li>Please carry a valid ID proof for verification.</li>
+                        <li>Children above 5 years require a separate ticket.</li>
+                        <li>Smoking and consumption of alcohol is strictly prohibited.</li>
+                        <li>The bus operator reserves the right to change the seat in case of any operational issue.</li>
+                    </ul>
+                </div>
+
+                <div class="confirmation-actions">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Ticket
+                    </button>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-print"></i> Print Ticket
+                    </button>
+                    <button class="btn btn-outline" onclick="location.href='index.html'">
+                        <i class="fas fa-home"></i> Back to Home
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">BusGo</span>
+                    <p>Your trusted partner for bus ticket bookings.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> +1 (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> support@busgo.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, New York, NY 10001</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="newsletter-form" aria-label="Newsletter subscription">
+                        <input type="email" placeholder="Your Email" required aria-label="Email address">
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe to newsletter">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> BusGo. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
